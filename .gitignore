@@ -1,0 +1,5 @@
+out/
+*.class
+parking-report-*.txt
+.idea/
+*.iml
